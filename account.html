@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -14,6 +15,7 @@
             <a href="index.html">Trang chủ</a>
             <a href="products.html">Sản phẩm</a>
             <a href="about.html">Giới thiệu</a>
+            <a href="cart.html">Giỏ hàng</a>
             <a href="account.html">Tài khoản</a>
         </nav>
     </header>
@@ -24,41 +26,127 @@
     </section>
 
     <section class="intro">
-        <h2>Đăng nhập</h2>
 
-        <form>
-            <p>Email:</p>
-            <input type="email" placeholder="Nhập email">
+        <!-- THONG TIN NGUOI DANG NHAP -->
+        <div id="user-section" hidden>
+            <h2 id="user-info"></h2>
+            <button id="logout">Đăng xuất</button>
+        </div>
 
-            <p>Mật khẩu:</p>
-            <input type="password" placeholder="Nhập mật khẩu">
+        <!-- KHU VUC TAI KHOAN -->
+        <div id="account-section">
 
-            <br><br>
-            <button type="submit">Đăng nhập</button>
-        </form>
+            <!-- HAI LUA CHON -->
+            <div id="choice-section">
+                <h2>CHÀO MỪNG ĐẾN WORKA STORE</h2>
+                <p>Vui lòng chọn hình thức tài khoản</p>
 
-        <hr>
+                <button type="button" id="show-login">
+                    Đăng nhập
+                </button>
 
-        <h2>Đăng ký tài khoản</h2>
+                <button type="button" id="show-register">
+                    Đăng ký
+                </button>
+            </div>
 
-        <form>
-            <p>Họ và tên:</p>
-            <input type="text" placeholder="Nhập họ tên">
+            <!-- FORM DANG NHAP -->
+            <div id="login-section" hidden>
 
-            <p>Email:</p>
-            <input type="email" placeholder="Nhập email">
+                <h2>Đăng nhập</h2>
 
-            <p>Mật khẩu:</p>
-            <input type="password" placeholder="Tạo mật khẩu">
+                <form id="login-form">
 
-            <br><br>
-            <button type="submit">Đăng ký</button>
-        </form>
+                    <p>Email:</p>
+                    <input
+                        type="email"
+                        id="login-email"
+                        placeholder="Nhập email"
+                        required
+                    >
+
+                    <p>Mật khẩu:</p>
+                    <input
+                        type="password"
+                        id="login-password"
+                        placeholder="Nhập mật khẩu"
+                        required
+                    >
+
+                    <br><br>
+
+                    <button type="submit">
+                        Đăng nhập
+                    </button>
+
+                </form>
+
+                <br>
+
+                <button type="button" id="back-login">
+                    Quay lại
+                </button>
+
+            </div>
+
+            <!-- FORM DANG KY -->
+            <div id="register-section" hidden>
+
+                <h2>Đăng ký tài khoản</h2>
+
+                <form id="register-form">
+
+                    <p>Họ và tên:</p>
+                    <input
+                        type="text"
+                        id="register-name"
+                        placeholder="Nhập họ tên"
+                        required
+                    >
+
+                    <p>Email:</p>
+                    <input
+                        type="email"
+                        id="register-email"
+                        placeholder="Nhập email"
+                        required
+                    >
+
+                    <p>Mật khẩu:</p>
+                    <input
+                        type="password"
+                        id="register-password"
+                        placeholder="Tạo mật khẩu"
+                        minlength="6"
+                        required
+                    >
+
+                    <br><br>
+
+                    <button type="submit">
+                        Đăng ký
+                    </button>
+
+                </form>
+
+                <br>
+
+                <button type="button" id="back-register">
+                    Quay lại
+                </button>
+
+            </div>
+
+        </div>
+
     </section>
 
     <footer>
         <p>© 2026 WORKA STORE. All rights reserved.</p>
     </footer>
+
+    <!-- LIEN KET JAVASCRIPT -->
+    <script src="js/account.js"></script>
 
 </body>
 </html>
